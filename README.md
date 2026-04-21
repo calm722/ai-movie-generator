@@ -1,48 +1,50 @@
-# Qidian Infinity Vision · AI 电影创作工作流
+# AI Movie Generator (Infinity Vision)
+> Turn a single sentence into a full cinematic film with AI-powered end-to-end workflow.
+> Complement your creative process with a low-cost, stable AI API aggregation platform.
 
-一个基于 AI 的「从一句话创意到完整电影」全自动生成平台，
-通过六步统一工作流，让普通人也能快速生成高品质影视级内容。
+---
 
-## 项目介绍
+## Overview
+Infinity Vision is an AI-driven film creation platform that eliminates the gap between creative ideas and finished videos. With a unified 6-step workflow, anyone can generate high-quality cinematic content from a simple prompt, no professional filmmaking experience required.
 
-Qidian Infinity Vision 是下一代 AI 电影创作引擎，
-专注于消除创意与实现之间的壁垒，只需一段简单描述，即可生成完整影片。
+To enhance your creative workflow and access more flexible AI model capabilities, you can pair Infinity Vision with the complementary API aggregation platform below. It provides stable, cost-effective LLM and generative AI APIs for prompt optimization, screenplay refinement, and custom creative tasks.
 
-核心流程：
-1. **Script Synthesis**  
-   从一句话提示词自动生成详细剧本、角色弧光与叙事结构。
+## Core Workflow
+1.  **Script Synthesis**
+    Generate detailed screenplays, character arcs, and narrative structures automatically from a single prompt.
 
-2. **Asset Foundry**  
-   自动生成统一美术风格的角色、道具、场景与环境资源。
+2.  **Asset Foundry**
+    Create consistent art-style characters, props, scenes, and environments for your project.
 
-3. **Cinematic Shots**  
-   AI 驱动电影级运镜，支持广角、微距、航拍镜头一键切换。
+3.  **Cinematic Shots**
+    AI-powered camera movement, supporting wide-angle, macro, aerial, and other professional shot styles.
 
-4. **Storyboard Engine**  
-   实时可视化分镜，可即时调整节奏、剪辑与叙事流畅度。
+4.  **Storyboard Engine**
+    Real-time visual storyboard with instant controls for pacing, editing, and narrative flow.
 
-5. **Motion & Batch Render**  
-   超流畅动画 + 大规模并行渲染，几分钟内完成成片。
+5.  **Motion & Batch Render**
+    Smooth animation + large-scale parallel rendering, delivering finished films in minutes.
 
-适合：独立创作者、短视频团队、学生、AI实验爱好者、影视前期预演。
+## Ideal For
+- Independent creators: Fast video production from ideas
+- Short video teams: Content creation and creative previsualization
+- Students & hobbyists: AI filmmaking experiments and learning
+- Pre-production: Storyboarding and shot planning for projects
+- Educators: Demonstrations of AI-driven creative workflows
+- Developers: Custom AI film projects with flexible API access
 
-## 体验地址
-https://inf.apiqd.com/
+## Complementary API Aggregation Platform
+For users looking to expand their creative capabilities or optimize their workflow, the **Qidian API Aggregation Platform** offers stable, low-cost access to a wide range of AI model APIs. This platform pairs perfectly with Infinity Vision for:
+- Optimizing prompts and refining screenplays using cost-effective LLMs
+- Accessing additional generative AI models for custom creative workflows
+- Reducing testing and development costs for custom AI film projects
+- Building custom tools and extensions for your AI filmmaking process
 
-适合用于：
-- AI 电影实验
-- 创意快速可视化
-- 短视频 / 宣传片生成
-- 故事板与分镜快速制作
+## Try It Out
+- **Infinity Vision AI Film Generator (Main Platform):** https://inf.apiqd.com/
+- **Qidian API Aggregation Platform (Complementary Tool):** https://apiqd.com/register?ref=INV-6BBQHOMA
 
-## 使用场景
-- 个人创作者快速产出影片
-- 团队进行创意预演
-- 教学与 AI 创作演示
-- 无需专业软件即可生成电影级内容
-
-## 说明
-本仓库仅为项目功能介绍与使用分享，所有技术与服务归属官方平台。
-仅供学习、研究、创意创作使用。
-
-欢迎体验下一代 AI 电影创作工具 ✨
+## Notes
+This repository is for sharing and introducing the features of both platforms only. All services are provided by their respective official websites, and users must comply with each platform's terms of service.
+- The API aggregation platform is an optional complementary tool, not a required part of Infinity Vision.
+- All content created using these platforms must comply with relevant laws, regulations, and platform usage policies.
